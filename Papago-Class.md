@@ -10,6 +10,8 @@ const client = new Papago();
 - [translate](#translate)
 - [define](#define)
 
+Note: Please avoid using `auto` as value for the parameter `from` at any cost since it sends one additional request every time. Only use when you absolutely don't know what is the language of the source text.
+
 ## `validateLanguageCode`
 Parameters  
 - `code`: String ~ The code you want to validate e.g. `en`, `ko`

@@ -3,7 +3,7 @@ const { Papago } = require("papago-translate");
 const client = new Papago();
 ```
 
-### Table of Content
+# Table of Content
 - [STATIC] [validateLanguageCode](#validateLanguageCode)
 - [STATIC] [getSupportedLanguageCodes](#getSupportedLanguageCodes)
 - [detectLanguage](#detectLanguage)

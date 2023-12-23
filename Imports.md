@@ -6,7 +6,7 @@ console.log(papagoTranslate);
 ```
 
 ## `version` Property
-It is the version of the NPM package that your program is using e.g. `"0.0.1"`.
+It is the version of the NPM package that your program is using e.g. `"0.1.1"`.
 
 ## `Papago` Class
 ### Constructor

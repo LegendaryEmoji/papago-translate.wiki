@@ -2,7 +2,7 @@
 const papagoTranslate = require("papago-translate");
 
 console.log(papagoTranslate);
-// -> { version: "0.1.0", Papago: <Class> }
+// -> { version: "0.1.1", Papago: <Class> }
 ```
 
 ## `version` Property

@@ -122,8 +122,9 @@ Parameters
 - `honorific`: Boolean (Default = `false`) ~ Whether the translation should be honorific or not.
 - `locale`: String (Default = `"en"`) ~ The locale of the request and response data.
 - `raw_response`: Boolean (Default = `false`) ~ Whether the response data should be raw or not. You should only enable `raw_response` if you don't want all the additional processing or some other valid reason (e.g. some property not being present in parsed response).
-- `text`: String ~ The text you want to get the translation of.
-Result (**Object**):
+- `text`: String ~ The text you want to get the translation of.  
+
+Result (**Object**):  
 - `error`: Boolean ~ Whether there was any error or not.
 - [Optional] `message`: String ~ If `error` is true, this will contain the error message.
 - `result`: Object ~ The actual result of the translation.
@@ -324,8 +325,9 @@ Parameters
 - `to`: String (Default = `"en"`) ~ The language of the target text. If your `from` language is `en`, set this to `ko` then or if your `from` language is `ko`, set this to `en` then.
 - `locale`: String (Default = `"en"`) ~ The locale of the request and response data.
 - `raw_response`: Boolean (Default = `false`) ~ Whether the response data should be raw or not. You should only enable `raw_response` if you don't want all the additional processing or some other valid reason (e.g. some property not being present in parsed response).
-- `text`: String ~ The text you want to get the information of.
-Result (**Object**):
+- `text`: String ~ The text you want to get the information of.  
+
+Result (**Object**):  
 - `error`: Boolean ~ Whether there was any error or not.
 - [Optional] `message`: String ~ If `error` is true, this will contain the error message.
 - `result`: Object ~ The actual result of the request.
